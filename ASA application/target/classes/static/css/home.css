@@ -1,0 +1,79 @@
+body {
+    background: #eef1f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%; /* Increased width for better viewing */
+    max-width: 700px; /* Max width constraint */
+    margin: 20px auto;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* -------------------- Scroll Area -------------------- */
+.scroll-box {
+    height: 550px; /* Fixed height: Ensures the scrollbar is present */
+    overflow-y: scroll; /* Use 'scroll' to always show the bar, or 'auto' to show only when needed */
+    padding-right: 15px; /* Adds space for the scrollbar visually */
+}
+
+/* Post Styling */
+.postCard {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Better shadow */
+    transition: transform 0.2s;
+}
+
+.postCard:hover {
+    transform: translateY(-2px);
+}
+
+.postHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+    color: #666;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 5px;
+}
+
+.username {
+    font-weight: bold;
+    color: #007bff;
+    cursor: pointer;
+}
+
+.username:hover {
+    text-decoration: underline;
+}
+
+.postContent {
+    color: #333;
+    white-space: pre-wrap; /* Respects line breaks */
+}
+
+/* -------------------- Loader/Status -------------------- */
+.loader {
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bold;
+    color: #555;
+    margin-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.hidden {
+    display: none;
+}
