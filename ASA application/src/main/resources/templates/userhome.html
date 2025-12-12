@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+<link rel="stylesheet" th:href="@{/css/home.css}">
+</head>
+<body>
+
+	<div class="container">
+
+		<h2>Latest Posts</h2>
+
+		<main id="scrollBox" class="scroll-box">
+
+			<div id="postContainer"></div>
+
+		</main>
+		
+		<div id="loader" class="loader hidden">
+			Loading...
+		</div>
+		
+	</div>
+
+	<script th:src="@{/js/home.js}"></script>
+</body>
+</html>

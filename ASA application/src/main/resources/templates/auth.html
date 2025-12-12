@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Login / Register</title>
+
+    <link rel="stylesheet" th:href="@{/css/auth.css}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="tab-buttons">
+        <button id="loginTab" class="active" onclick="showLogin()">Login</button>
+        <button id="registerTab" onclick="showRegister()">Register</button>
+    </div>
+
+    <div class="card">
+
+        <!-- ---------- LOGIN FORM ---------- -->
+        <div id="loginForm">
+            <h2>Welcome Back</h2>
+
+            <input type="text" id="loginUserName" placeholder="Username">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button class="action-btn" onclick="loginUser()">Login</button>
+        </div>
+
+        <!-- ---------- REGISTER FORM ---------- -->
+        <div id="registerForm" style="display:none;">
+            <h2>Create Account</h2>
+
+            <input type="text" id="regUsername" placeholder="Username">
+            <input type="email" id="regEmail" placeholder="Email">
+            <input type="password" id="regPassword" placeholder="Password">
+
+            <select id="regRole">
+                <option value="USER">USER</option>
+                <option value="BUSINESS">BUSINESS</option>
+            </select>
+
+            <button class="action-btn" onclick="registerUser()">Register</button>
+        </div>
+
+    </div>
+</div>
+
+<script th:src="@{/js/auth.js}"></script>
+
+</body>
+</html>
